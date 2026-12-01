@@ -1,0 +1,1 @@
+export const ASSESSMENT_CONFIG = { trialsPerNoteTimbreOctave:1, voiceTrialsPerPitchClass:3, extraSineTrials:36, assessmentIntervalDays:14, followupDays:[30,90], afterVoiceCooldownMinutes:30, badgeAccuracy:0.9, badgeMedianRtMs:2000, highOctaveSdWarning:0.25 } as const

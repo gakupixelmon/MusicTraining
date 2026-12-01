@@ -1,0 +1,24 @@
+{
+  "nodes": [
+    { "id":"t0.rhythm", "track":"T0", "title":"リズムと拍子", "prerequisites":[], "kcIds":["kc.rhythm.beat","kc.rhythm.meter"] },
+    { "id":"t0.intervals", "track":"T0", "title":"音程", "prerequisites":[], "kcIds":["kc.interval.size","kc.interval.quality"] },
+    { "id":"t0.scales", "track":"T0", "title":"長短音階", "prerequisites":[], "kcIds":["kc.scale.major","kc.scale.minor"] },
+    { "id":"t0.keys", "track":"T0", "title":"調号", "prerequisites":["t0.scales"], "kcIds":["kc.key.signature","kc.key.tonic"] },
+    { "id":"t1.degrees", "track":"T1", "title":"音階度数の傾性", "prerequisites":["t0.scales"], "kcIds":["kc.degree.function","kc.degree.leading"] },
+    { "id":"t1.motive", "track":"T1", "title":"動機と旋律", "prerequisites":["t0.rhythm","t0.scales"], "kcIds":["kc.motive.repeat","kc.melody.contour"] },
+    { "id":"t2.triads", "track":"T2", "title":"ダイアトニック和音", "prerequisites":["t0.scales","t0.keys"], "kcIds":["kc.chord.triad","kc.chord.diatonic"] },
+    { "id":"t2.function", "track":"T2", "title":"T・S・D機能", "prerequisites":["t2.triads"], "kcIds":["kc.harmony.function","kc.harmony.progression"] },
+    { "id":"t2.cadence", "track":"T2", "title":"終止形", "prerequisites":["t2.function","t1.degrees"], "kcIds":["kc.cadence.hc","kc.cadence.pac"] }
+  ],
+  "kcs": [
+    {"id":"kc.rhythm.beat","nodeId":"t0.rhythm","description":"拍と拍節","styles":["all"]},{"id":"kc.rhythm.meter","nodeId":"t0.rhythm","description":"拍子記号","styles":["all"]},
+    {"id":"kc.interval.size","nodeId":"t0.intervals","description":"音程の度数","styles":["all"]},{"id":"kc.interval.quality","nodeId":"t0.intervals","description":"音程の種類","styles":["all"]},
+    {"id":"kc.scale.major","nodeId":"t0.scales","description":"長音階","styles":["all"]},{"id":"kc.scale.minor","nodeId":"t0.scales","description":"短音階","styles":["all"]},
+    {"id":"kc.key.signature","nodeId":"t0.keys","description":"調号","styles":["all"]},{"id":"kc.key.tonic","nodeId":"t0.keys","description":"主音と調","styles":["all"]},
+    {"id":"kc.degree.function","nodeId":"t1.degrees","description":"音階度数","styles":["all"]},{"id":"kc.degree.leading","nodeId":"t1.degrees","description":"導音の傾性","styles":["classical","pop"]},
+    {"id":"kc.motive.repeat","nodeId":"t1.motive","description":"動機の反復と変化","styles":["all"]},{"id":"kc.melody.contour","nodeId":"t1.motive","description":"旋律の輪郭","styles":["all"]},
+    {"id":"kc.chord.triad","nodeId":"t2.triads","description":"三和音","styles":["all"]},{"id":"kc.chord.diatonic","nodeId":"t2.triads","description":"ダイアトニック和音","styles":["all"]},
+    {"id":"kc.harmony.function","nodeId":"t2.function","description":"和声機能","styles":["all"]},{"id":"kc.harmony.progression","nodeId":"t2.function","description":"機能進行","styles":["classical","pop"]},
+    {"id":"kc.cadence.hc","nodeId":"t2.cadence","description":"半終止","styles":["all"]},{"id":"kc.cadence.pac","nodeId":"t2.cadence","description":"完全終止","styles":["all"]}
+  ]
+}
