@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@tonejs/midi": "^2.0.28",
-    "@tonaljs/tonal": "^6.4.2",
+    "@tonaljs/tonal": "^4.10.0",
     "dexie": "^4.0.11",
     "pitchy": "^4.1.0",
     "react": "^19.0.0",
